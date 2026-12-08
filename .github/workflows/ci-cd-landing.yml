@@ -30,7 +30,7 @@ jobs:
       
     # Crear la imagen
     - name: Construir la imagen de Docker
-      run: docker build -t ghcr.io/ddbdelgado-collab/ci-cd-4-A-daniel:1-0.0 .
+      run: docker build -t ghcr.io/ddbdelgado-collab/ci-cd-4-a-daniel:1-0.0 .
 
     # Login a GitHub - se debe crear la variable o secret GHCR_PATH
     - name: Login en Github registry
@@ -38,4 +38,4 @@ jobs:
 
     # Publicar la imagen creada
     - name: Publicar la imagen
-      run: docker push ghcr.io/ddbdelgado-collab/ci-cd-4-A-daniel:1-0.0
+      run: docker push ghcr.io/ddbdelgado-collab/ci-cd-4-a-daniel:1-0.0
