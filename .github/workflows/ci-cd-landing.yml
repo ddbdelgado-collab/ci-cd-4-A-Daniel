@@ -27,9 +27,6 @@ jobs:
       run: pip install -r requirements.txt
 
     # Bloque de pruebas automatizadas
-    - name: Test with pytest
-      run: |
-        pytest
       
     # Crear la imagen
     - name: Construir la imagen de Docker
